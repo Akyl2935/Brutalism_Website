@@ -1,0 +1,332 @@
+.timeline-era {
+  padding: var(--space-2xl) 0;
+  position: relative;
+}
+
+.era-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--grid-margin);
+}
+
+.era-header {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: var(--space-xl);
+  margin-bottom: var(--space-xl);
+  padding-bottom: var(--space-xl);
+  border-bottom: var(--border-medium);
+}
+
+.era-number {
+  font-size: 6rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--era-color);
+  opacity: 0.3;
+}
+
+.era-header-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.era-years {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--era-color);
+}
+
+.era-title {
+  font-size: var(--text-4xl);
+  font-weight: 800;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.era-description {
+  font-size: var(--text-lg);
+  color: var(--color-gray-medium);
+  max-width: 600px;
+}
+
+/* Long Description */
+.era-long-description {
+  margin-bottom: var(--space-2xl);
+  max-width: 900px;
+}
+
+.era-long-description p {
+  font-size: var(--text-base);
+  line-height: 1.8;
+  color: var(--color-gray-dark);
+  margin-bottom: var(--space-md);
+}
+
+.era-long-description p:last-child {
+  margin-bottom: 0;
+}
+
+/* Content sections */
+.era-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  margin-bottom: var(--space-2xl);
+}
+
+.era-section-title {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-sm);
+  border-bottom: var(--border-thin);
+}
+
+/* Events - Enhanced styling */
+.era-events-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.era-event {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding-left: var(--space-md);
+  border-left: 3px solid var(--era-color);
+  transition: border-color 0.2s;
+}
+
+.era-event:hover {
+  border-left-color: var(--color-black);
+}
+
+.era-event-header {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+}
+
+.era-event-year {
+  font-size: var(--text-sm);
+  font-weight: 800;
+  color: var(--era-color);
+  font-family: var(--font-mono);
+}
+
+.era-event-title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.era-event-description {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: var(--color-gray-medium);
+  margin: 0;
+}
+
+.era-event-marker {
+  color: var(--era-color);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.era-event-text {
+  font-size: var(--text-base);
+  line-height: 1.5;
+}
+
+/* Artists */
+.era-artists-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.era-artist {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-md) var(--space-lg);
+  background: var(--color-black);
+  color: var(--color-white);
+  text-decoration: none;
+  border: var(--border-medium);
+  border-color: var(--color-black);
+  transition: all 0.2s;
+}
+
+.era-artist:hover {
+  background: var(--era-color);
+  color: var(--color-black);
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 var(--color-black);
+}
+
+.era-artist-name {
+  font-size: var(--text-base);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.era-artist-aka {
+  font-size: var(--text-xs);
+  opacity: 0.7;
+}
+
+/* Characteristics */
+.era-characteristics {
+  margin-bottom: var(--space-2xl);
+}
+
+.era-characteristics-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-md);
+}
+
+.era-characteristic {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  padding: var(--space-md);
+  background: var(--color-gray-lighter);
+  border-left: 4px solid var(--era-color);
+}
+
+.characteristic-marker {
+  color: var(--era-color);
+  font-size: var(--text-xs);
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+/* Defining Albums */
+.era-albums {
+  margin-bottom: var(--space-2xl);
+}
+
+.era-albums-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-sm);
+}
+
+.era-album {
+  font-size: var(--text-base);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--color-black);
+  color: var(--color-white);
+  font-weight: 500;
+  position: relative;
+  transition: all 0.2s;
+}
+
+.era-album::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--era-color);
+}
+
+.era-album:hover {
+  transform: translateX(4px);
+}
+
+/* Cultural Impact */
+.era-impact {
+  margin-bottom: var(--space-xl);
+  padding: var(--space-xl);
+  background: var(--color-gray-lighter);
+  border-left: 6px solid var(--era-color);
+}
+
+.era-impact-text {
+  font-size: var(--text-lg);
+  line-height: 1.7;
+  color: var(--color-gray-dark);
+  margin: 0;
+}
+
+/* Divider */
+.era-divider {
+  height: 8px;
+  background: var(--era-color);
+  margin-top: var(--space-2xl);
+}
+
+/* Mobile */
+@media (max-width: 1024px) {
+  .era-header {
+    grid-template-columns: 80px 1fr;
+  }
+
+  .era-number {
+    font-size: 4rem;
+  }
+
+  .era-title {
+    font-size: var(--text-3xl);
+  }
+
+  .era-characteristics-list,
+  .era-albums-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .era-header {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .era-number {
+    font-size: 3rem;
+  }
+
+  .era-content {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .era-title {
+    font-size: var(--text-2xl);
+  }
+
+  .era-long-description p {
+    font-size: var(--text-sm);
+  }
+
+  .era-event-title {
+    font-size: var(--text-base);
+  }
+
+  .era-impact {
+    padding: var(--space-lg);
+  }
+
+  .era-impact-text {
+    font-size: var(--text-base);
+  }
+}

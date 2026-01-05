@@ -1,0 +1,54 @@
+:root {
+  /* Colors - High Contrast */
+  --color-black: #000000;
+  --color-white: #FFFFFF;
+  --color-gray-dark: #1A1A1A;
+  --color-gray-medium: #666666;
+  --color-gray-light: #E5E5E5;
+
+  /* Accent Colors (for eras) */
+  --color-old-school: #FF6B00;
+  --color-golden-age: #FFD700;
+  --color-bling-era: #C0C0C0;
+  --color-blog-era: #00BFFF;
+  --color-streaming-era: #9B59B6;
+
+  /* Typography */
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Consolas', 'Monaco', monospace;
+  --font-display: 'JetBrains Mono', monospace;
+
+  /* Font Sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 3rem;
+  --text-4xl: 4rem;
+  --text-hero: clamp(3rem, 10vw, 8rem);
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+  --space-xl: 4rem;
+  --space-2xl: 8rem;
+
+  /* Borders */
+  --border-thin: 1px solid var(--color-black);
+  --border-medium: 2px solid var(--color-black);
+  --border-thick: 4px solid var(--color-black);
+
+  /* Grid */
+  --grid-columns: 12;
+  --grid-gap: 1rem;
+  --grid-margin: 2rem;
+
+  /* Z-index */
+  --z-base: 1;
+  --z-header: 100;
+  --z-modal: 200;
+  --z-grid-overlay: 9999;
+}

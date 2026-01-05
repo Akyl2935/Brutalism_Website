@@ -1,0 +1,79 @@
+.artist-bio {
+  padding: var(--space-2xl) 0;
+  border-bottom: var(--border-thick);
+}
+
+.bio-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--grid-margin);
+}
+
+.bio-title {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-sm);
+  border-bottom: var(--border-thin);
+}
+
+.bio-content {
+  max-width: 800px;
+}
+
+.bio-text {
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  color: var(--color-gray-dark);
+}
+
+.bio-quote {
+  margin: var(--space-2xl) 0 0;
+  padding: var(--space-xl);
+  background: var(--color-black);
+  color: var(--color-white);
+  border: var(--border-thick);
+  position: relative;
+}
+
+.quote-mark {
+  position: absolute;
+  top: -20px;
+  left: var(--space-lg);
+  font-size: 6rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-gray-dark);
+}
+
+.quote-text {
+  font-size: var(--text-xl);
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: var(--space-md);
+}
+
+.quote-author {
+  font-size: var(--text-sm);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--color-gray-medium);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .bio-text {
+    font-size: var(--text-base);
+  }
+
+  .quote-text {
+    font-size: var(--text-lg);
+  }
+
+  .quote-mark {
+    font-size: 4rem;
+    top: -10px;
+  }
+}

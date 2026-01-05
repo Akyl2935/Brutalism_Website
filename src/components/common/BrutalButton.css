@@ -1,0 +1,83 @@
+.brutal-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  border: var(--border-thick);
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  position: relative;
+}
+
+.brutal-button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 var(--color-black);
+}
+
+.brutal-button:active {
+  transform: translate(0, 0);
+  box-shadow: none;
+}
+
+/* Variants */
+.brutal-button--primary {
+  background: var(--color-black);
+  color: var(--color-white);
+  border-color: var(--color-black);
+}
+
+.brutal-button--primary:hover {
+  background: var(--color-gray-dark);
+}
+
+.brutal-button--secondary {
+  background: transparent;
+  color: var(--color-black);
+  border-color: var(--color-black);
+}
+
+.brutal-button--secondary:hover {
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+.brutal-button--ghost {
+  background: transparent;
+  color: var(--color-black);
+  border-color: transparent;
+}
+
+.brutal-button--ghost:hover {
+  border-color: var(--color-black);
+}
+
+.brutal-button--inverted {
+  background: var(--color-white);
+  color: var(--color-black);
+  border-color: var(--color-white);
+}
+
+.brutal-button--inverted:hover {
+  box-shadow: 4px 4px 0 var(--color-white);
+}
+
+/* Sizes */
+.brutal-button--small {
+  font-size: var(--text-xs);
+  padding: var(--space-xs) var(--space-sm);
+}
+
+.brutal-button--medium {
+  font-size: var(--text-sm);
+  padding: var(--space-sm) var(--space-lg);
+}
+
+.brutal-button--large {
+  font-size: var(--text-base);
+  padding: var(--space-md) var(--space-xl);
+}
